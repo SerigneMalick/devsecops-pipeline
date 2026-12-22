@@ -1,0 +1,23 @@
+# Environnement virtuel Python
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement
+.env
+.env.*
+
+# Configuration locale VS Code
+.vscode/
+
+# Fichiers de logs
+*.log
+
+# Cache des tests
+.pytest_cache/
+
+# Rapports de couverture
+.coverage
+htmlcov/
